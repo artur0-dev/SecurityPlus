@@ -1,0 +1,38 @@
+sqlite3 logs.db <<EOF
+CREATE TABLE IF NOT EXISTS alertas_suricata (
+    id INTEGER PRIMARY KEY AUTOINCREMENT,
+    fecha_hora TEXT,
+    ip_origen TEXT,
+    ip_destino TEXT,
+    protocolo TEXT,
+    firma TEXT,
+    severidad INTEGER,
+    UNIQUE (ip_origen, firma)
+);
+
+CREATE TABLE IF NOT EXISTS bans_fail2ban (
+    id INTEGER PRIMARY KEY AUTOINCREMENT,
+    fecha TEXT,
+    jail TEXT,
+    ip TEXT,
+    UNIQUE (ip, jail)
+);
+
+CREATE TABLE IF NOT EXISTS modsecurity_logs (
+    id INTEGER PRIMARY KEY AUTOINCREMENT,
+    fecha TEXT,
+    ip_cliente TEXT,
+    url TEXT,
+    tipo_ataque TEXT,
+    puntos INTEGER,
+    estado INTEGER
+);
+CREATE TABLE IF NOT EXISTS ssh_authlogs (
+    id INTEGER PRIMARY KEY AUTOINCREMENT,
+    fecha TEXT NOT NULL,
+    ip TEXT NOT NULL,
+    usuario TEXT NOT NULL,
+    tipo TEXT NOT NULL
+);
+
+EOF

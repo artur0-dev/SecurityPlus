@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SecurityPlus - Seguridad Web Avanzada</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    
+
+    <!-- Panel Login-->
+    <div class="login" id="panel-login">
+        <div class="contenedor-login">
+            <button class="login-close" onclick="closeLogin()">×</button>
+            <h2>ACCESO SEGURO</h2>
+
+            <form id="loginForm">
+                <input type="text" id="usuario" name="usuario" placeholder="Usuario" required>
+                <input type="password" id="password" name="password" placeholder="Contrasena" required>
+                <input type="email" name="email" placeholder="Correo electrónico" id="emailid" style="display:none;">
+
+                <div>
+                    <button type="submit" class="btnLogin" data-action="login">Iniciar Sesión</button>
+                </div>
+
+                <div>
+                    <button type="button" class="btnLogin btn-registrarse" id="loginBtnRegister">Registrarse</button>
+                    <button type="button" class="btnLogin btnVolverLogin" id="loginBtnLogin" style="display:none;">Volver al Login</button>
+                </div>
+            </form>
+        </div>
+    </div>
+    <!-- Nav bar -->
+    <nav>
+        <div class="nav-container">
+            <div class="logo">SecurityPlus</div>
+            <button class="menu-movil" id="menuMovil">☰</button>
+            <div class="nav-center">
+                <ul class="nav-links" id="navLinks">
+                    <li><a href="#inicio">Inicio</a></li>
+                    <li><a href="#servicios">Servicios</a></li>
+                    <li><a href="#contacto">Contacto</a></li>
+                </ul>
+            </div>
+            <button id="loginButton"class="btn-login" onclick="openLogin()">Login</button>
+	
+	    <div id="panelUsuario" style="display:none;">
+    		<p id="nombreUsuario"></p>
+    		<p id="emailUsuario"></p>
+    		<button id="logoutBtn">Cerrar sesion</button>
+	    </div>
+        </div>
+    </nav>
+
+    <div class="fondo-cuadrados"></div>
+    <div class="fondo-color"></div>
+
+    <!-- Inicio -->
+    <section id="inicio" class="inicio">
+        <div>
+            <h1>SEGURIDAD WEB DEFINITIVA</h1>
+            <p>Protegemos tu infraestructura digital con tecnología de última generación y monitoreo 24/7. Tu seguridad es nuestra misión.</p>
+            <div class="botones-inicio">
+                <button class="btn btn-inicio-1" onclick="scrollToSection('contacto')">Solicitar Consultoría</button>
+                <button class="btn btn-inicio-2" onclick="scrollToSection('servicios')">Ver Servicios</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Servicios -->
+    <section class="servicios" id="servicios">
+        <div class="contenedor">
+            <h2 class="titulo">NUESTROS SERVICIOS</h2>
+            <p class="subtitulo">Soluciones integrales de ciberseguridad adaptadas a las necesidades de tu empresa</p>
+            
+            <div class="grid bloque-grid">
+                
+                <div class="carta-servicios">
+                    <div class="icono-servicio">🔐</div>
+                    <h3>Certificados SSL/TLS</h3>
+                    <p>Implementación y gestión de certificados de seguridad. Cifrado de extremo a extremo para proteger datos sensibles.</p>
+                </div>
+
+                <div class="carta-servicios">
+                    <div class="icono-servicio">🕵️</div>
+                    <h3>Monitoreo 24/7</h3>
+                    <p>Vigilancia continua de tu infraestructura con alertas en tiempo real. SOC dedicado para respuesta inmediata ante incidentes.</p>
+                </div>
+
+                <div class="carta-servicios">
+                    <div class="icono-servicio">🛡️</div>
+                    <h3>Protección DDoS</h3>
+                    <p>Mitigación avanzada de ataques de denegación de servicio. Mantén tu sitio online incluso bajo ataque masivo.</p>
+                </div>
+
+                <div class="carta-servicios">
+                    <div class="icono-servicio">🔍</div>
+                    <h3>Análisis Forense</h3>
+                    <p>Investigación post-incidente y recuperación de sistemas comprometidos. Evidencia digital para procesos legales.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sobre nosotros -->
+    <section class="sobreonosotros">
+        <div class="contenedor">
+            <h2 class="titulo">¿POR QUÉ ELEGIRNOS?</h2>
+            <p class="subtitulo">Tecnología de vanguardia combinada con expertise humano</p>
+            
+            <div class="contenedor-grid-sobrenosotros">
+                <div class="div-sobrenosotros">
+                    <div class="numero-sobrenosotros">01</div>
+                    <h3>Soluciones Innovadoras</h3>
+                    <p class="parrafo-sobrenosotros">Aplicamos estrategias modernas para anticiparnos a problemas antes de que ocurran</p>
+                </div>
+
+                <div class="div-sobrenosotros">
+                    <div class="numero-sobrenosotros">02</div>
+                    <h3>Equipo Certificado</h3>
+                    <p class="parrafo-sobrenosotros">Profesionales con certificaciones y experiencia comprobada</p>
+                </div>
+
+                <div class="div-sobrenosotros">
+                    <div class="numero-sobrenosotros">03</div>
+                    <h3>Respuesta Rápida</h3>
+                    <p class="parrafo-sobrenosotros">Tiempo de respuesta promedio de 5 minutos ante incidentes críticos</p>
+                </div>
+
+                <div class="div-sobrenosotros">
+                    <div class="numero-sobrenosotros">04</div>
+                    <h3>Cumplimiento Legal</h3>
+                    <p class="parrafo-sobrenosotros">Adherencia a GDPR, ISO 27001 y normativas locales</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Estadisticas -->
+    <section class="estadisticas">
+        <div class="contenedor">
+            <h2 class="titulo">RESULTADOS QUE HABLAN</h2>
+            <p class="subtitulo">Números que demuestran nuestro compromiso con la excelencia</p>
+            
+            <div class="estadisticas-grid">
+                <div class="estadisticas-bloque">
+                    <div class="estadisticas-number">500+</div>
+                    <div class="estadisticas-label">Clientes Protegidos</div>
+                </div>
+
+                <div class="estadisticas-bloque">
+                    <div class="estadisticas-number">99.9%</div>
+                    <div class="estadisticas-label">Disponibilidad</div>
+                </div>
+
+                <div class="estadisticas-bloque">
+                    <div class="estadisticas-number">10K+</div>
+                    <div class="estadisticas-label">Amenazas Bloqueadas/día</div>
+                </div>
+
+                <div class="estadisticas-bloque">
+                    <div class="estadisticas-number">24/7</div>
+                    <div class="estadisticas-label">Horas de Monitoreo</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact form -->
+    <section id="contacto" class="contact">
+        <div class="contenedor">
+            <div class="contact-contenido">
+                <h2 class="titulo">PROTEGE TU NEGOCIO HOY</h2>
+                <p class="subtitulo">Contáctanos para una evaluación gratuita de seguridad</p>
+                
+                <form id="contactForm"class="contact-form" onsubmit="handleSubmit(event)">
+                    <div>
+                        <input  id="nombre"name="nombre"type="text" placeholder="Nombre" required>
+                    </div>
+                    <div>
+                        <input id="email" name="email" type="email" placeholder="Email" required>
+                    </div>
+                    <div>
+                        <textarea id="mensaje" name="mensaje" placeholder="¿Como podemos ayudarte?"></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-inicio-1">Enviar Consulta</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="contenedor-footer">
+            <div class="footer-links">
+                <a href="#inicio">Inicio</a>
+                <a href="#servicios">Servicios</a>
+                <a href="#contacto">Contacto</a>
+                <a href="#">Política de Privacidad</a>
+                <a href="#">Términos de Servicio</a>
+            </div>
+            <div class="copyright">
+                © 2026  SecurityPlus. Todos los derechos reservados. | Madrid, España
+            </div>
+        </div>
+    </footer>
+	<script>
+	document.addEventListener('DOMContentLoaded', function(){
+
+	// ================== Comp Login ==================
+
+	const loginForm = document.getElementById('loginForm');
+	const emailid = document.getElementById('emailid');
+	const loginRegisterBtn = document.getElementById('loginBtnRegister');
+	//Volver al login
+	const loginBtn = document.getElementById('loginBtnLogin');
+
+	let registrado = false;
+
+	// Mostrar registro
+	if(loginRegisterBtn){
+	loginRegisterBtn.addEventListener('click', () => {
+
+		registrado = true;
+
+		emailid.style.display = "block";
+		loginRegisterBtn.style.display = "none";
+		loginBtn.style.display = "inline";
+
+		loginForm.querySelector('[data-action="login"]').textContent = "Registrarse";
+	});
+	}
+
+	// Volver login
+	if(loginBtn){
+	loginBtn.addEventListener('click', () => {
+
+		registrado = false;
+
+		emailid.style.display = "none";
+		loginRegisterBtn.style.display = "inline";
+		loginBtn.style.display = "none";
+
+		loginForm.querySelector('[data-action="login"]').textContent = "Iniciar Sesión";
+	});
+	}
+
+
+	// Menu movil
+
+	const menuToggle = document.getElementById("menuMovil");
+	const navLinks = document.getElementById("navLinks");
+
+	menuToggle.addEventListener("click", () => {
+		navLinks.classList.toggle("active");
+	});
+
+	// Enviar formulario Registro/Login
+	if(loginForm){
+	loginForm.addEventListener('submit', function(e){
+
+		e.preventDefault();
+
+		const usuario = document.getElementById('usuario').value.trim();
+		const password = document.getElementById('password').value.trim();
+		const email = document.getElementById('emailid').value.trim();
+
+		const action = registrado ? 'registrar' : 'login';
+
+		//console.log("Enviando:", action);
+
+		fetch('login.php', {
+			method: 'POST',
+			headers: {'Content-Type':'application/json'},
+			body: JSON.stringify({
+				usuario,
+				password,
+				email,
+				action
+			})
+		})
+		.then(r => r.json())
+		.then(data => {
+
+			alert(data.message);
+
+			if(data.success){
+
+				localStorage.setItem('sesionUsuario', JSON.stringify({
+					usuario: data.usuario,
+					email: data.email
+				}));
+
+				closeLogin();
+				loginBtnpanelUsuario();
+			}
+
+		})
+		.catch(err => {
+			console.error(err);
+			alert("Error servidor"+err);
+		});
+
+	});
+	}
+
+	// ================== PANEL LOGIN ==================
+
+	function openLogin(){
+		document.getElementById('panel-login').classList.add('active');
+		document.body.style.overflow = 'hidden';
+	}
+
+	function closeLogin(){
+		document.getElementById('panel-login').classList.remove('active');
+		document.body.style.overflow = 'auto';
+	}
+
+	// Hacer globales
+	window.openLogin = openLogin;
+	window.closeLogin = closeLogin;
+
+	// ================== PANEL USUARIO ==================
+
+	function loginBtnpanelUsuario(){
+
+		const usuario = JSON.parse(localStorage.getItem('sesionUsuario'));
+		if(!usuario) return;
+
+		document.getElementById('nombreUsuario').textContent =
+			`Usuario: ${usuario.usuario}`;
+
+		document.getElementById('emailUsuario').textContent =
+			`Email: ${usuario.email}`;
+
+		document.getElementById('loginButton').style.display = 'none';
+		document.getElementById('panelUsuario').style.display = 'block';
+	}
+
+	window.loginBtnpanelUsuario = loginBtnpanelUsuario;
+
+
+	loginBtnpanelUsuario();
+
+	// Logout
+	const logoutBtn = document.getElementById('logoutBtn');
+
+	if(logoutBtn){
+	logoutBtn.addEventListener('click', () => {
+
+		localStorage.removeItem('sesionUsuario');
+
+		document.getElementById('panelUsuario').style.display = 'none';
+		document.getElementById('loginButton').style.display = 'inline';
+
+	});
+	}
+
+	// ================== Form CONTACTO ==================
+
+	const form = document.getElementById('contactForm');
+
+	if(form){
+	form.addEventListener('submit', function(e){
+
+		e.preventDefault();
+
+		const formData = new FormData(form);
+
+		fetch('contacto.php', {
+			method: 'POST',
+			body: formData
+		})
+		.then(res => res.text())
+		.then(() => form.reset())
+		.catch(err => console.error(err));
+	});
+	}
+
+
+	});
+	</script>	 
+</body>
+</html>
