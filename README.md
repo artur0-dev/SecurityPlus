@@ -332,8 +332,6 @@ Durante el desarrollo del proyecto se trabajó con conceptos relacionados con:
 * Administración de Apache, PHP y MySQL.
 * Análisis de actividad maliciosa.
 
-## 👤 Autor
-
 Proyecto personal orientado a **Ciberseguridad, SOC, Blue Team y administración segura de infraestructuras**.
 
 
