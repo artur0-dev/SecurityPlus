@@ -282,23 +282,28 @@ Esto proporciona una aproximación práctica a un modelo de seguridad basado en 
 
 ### Suricata
 
-> Añadir captura de alertas generadas por Suricata.
+> <img width="1520" height="336" alt="image" src="https://github.com/user-attachments/assets/1022ea71-c571-4161-b49c-7b1e7582c949" />
+
 
 ### ModSecurity
 
-> Añadir captura de una petición bloqueada por el WAF.
+> <img width="819" height="332" alt="image" src="https://github.com/user-attachments/assets/c832f7d3-1ff9-4a5c-9282-15fe5430ed0d" />
+
 
 ### Fail2Ban
 
-> Añadir captura mostrando una IP bloqueada.
+> <img width="618" height="362" alt="image" src="https://github.com/user-attachments/assets/9071c5fd-7fb4-4845-af48-290d6c596429" />
+
 
 ### Grafana
 
-> Añadir captura del dashboard con las IPs y ataques detectados.
+> <img width="1534" height="535" alt="image" src="https://github.com/user-attachments/assets/5b3e91da-febe-4fe9-9627-1c63d5610dea" />
+
 
 ### Backups
 
-> Añadir captura de la ejecución automática y del backup cifrado.
+> <img width="1618" height="124" alt="image" src="https://github.com/user-attachments/assets/cbc39d8b-55ee-4202-ba93-1f561ce361ee" />
+
 
 ## 📂 Estructura del proyecto
 
