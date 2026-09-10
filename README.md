@@ -6,8 +6,6 @@ El proyecto combina un servidor web, controles de seguridad, monitorización y u
 
 ## 🏗️ Arquitectura
 
-![Arquitectura del proyecto](architecture.png)
-
 La infraestructura está desplegada sobre un **VPS con Ubuntu Server** y utiliza diferentes capas de seguridad:
 
 * 🌐 **Apache + PHP** → Servidor y aplicación web.
