@@ -46,8 +46,6 @@ Permite analizar el tráfico y generar alertas ante diferentes tipos de activida
 * SYN Flood.
 * HTTP Flood.
 * HTTPS Flood.
-* SQL Injection.
-* Cross-Site Scripting (XSS).
 * Actividad relacionada con Nmap.
 
 Las alertas generadas por Suricata se utilizan posteriormente para el análisis y monitorización de la infraestructura.
@@ -62,7 +60,6 @@ Se utiliza para detectar y bloquear ataques dirigidos contra la aplicación, inc
 * Cross-Site Scripting.
 * Intentos de explotación de vulnerabilidades web.
 * Ataques de fuerza bruta.
-* Peticiones HTTP maliciosas.
 
 La configuración utiliza las reglas de **OWASP Core Rule Set (CRS)**.
 
@@ -77,8 +74,6 @@ Cuando se supera el número de intentos configurado, Fail2Ban puede bloquear aut
 Se utiliza principalmente para proteger:
 
 * SSH.
-* Apache.
-* Servicios web.
 * Eventos relacionados con ataques detectados.
 
 Esto permite convertir determinadas detecciones en una respuesta automática.
@@ -99,28 +94,6 @@ El dashboard permite analizar información como:
 * Evolución temporal de los eventos.
 
 Esto permite tener una visión rápida del estado de seguridad del servidor y analizar qué direcciones IP están generando actividad maliciosa.
-
-### Ejemplo del dashboard
-
-> Añadir aquí una captura del dashboard de Grafana.
-
-```text
-┌───────────────────────────────────────────────┐
-│              SECURITY DASHBOARD               │
-├───────────────────────────────────────────────┤
-│                                               │
-│  🚨 Alertas       🌐 IPs       🚫 Bloqueadas │
-│                                               │
-│  ┌─────────────────────────────────────────┐  │
-│  │       Ataques detectados por hora       │  │
-│  └─────────────────────────────────────────┘  │
-│                                               │
-│  ┌──────────────────┐ ┌────────────────────┐ │
-│  │ Top IPs atacante │ │ Tipo de ataque     │ │
-│  └──────────────────┘ └────────────────────┘ │
-│                                               │
-└───────────────────────────────────────────────┘
-```
 
 ## 🔐 HTTPS
 
