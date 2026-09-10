@@ -253,7 +253,8 @@ Esto proporciona una aproximación práctica a un modelo de seguridad basado en 
 
 ### Suricata
 
-> <img width="1520" height="336" alt="image" src="https://github.com/user-attachments/assets/1022ea71-c571-4161-b49c-7b1e7582c949" />
+> <img width="1517" height="329" alt="image" src="https://github.com/user-attachments/assets/0811749a-52d7-48d4-aae5-e6f32e059ece" />
+
 
 
 ### ModSecurity
